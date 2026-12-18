@@ -14,6 +14,13 @@ claude plugin marketplace add kkimniu/prisma-guard
 claude plugin install prisma-guard@prisma-guard
 ```
 
+Claude Code 입력창에서는 다음과 같이 한 줄씩 실행해도 됩니다.
+
+```
+/plugin marketplace add kkimniu/prisma-guard
+/plugin install prisma-guard@prisma-guard
+```
+
 설치 후 Claude Code를 다시 시작하세요.
 
 ## 동작
