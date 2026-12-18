@@ -1,0 +1,6 @@
+{
+  "name": "prisma-guard",
+  "description": "DB를 변경하는 Prisma 명령을 실행 전에 차단합니다.",
+  "version": "0.1.0",
+  "author": { "name": "kkimniu" }
+}

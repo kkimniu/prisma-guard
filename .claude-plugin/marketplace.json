@@ -1,0 +1,12 @@
+{
+  "name": "prisma-guard",
+  "description": "Prisma DB 보호 훅 플러그인",
+  "owner": { "name": "kkimniu" },
+  "plugins": [
+    {
+      "name": "prisma-guard",
+      "source": "./",
+      "description": "DB를 변경하는 Prisma 명령을 실행 전에 차단합니다."
+    }
+  ]
+}
